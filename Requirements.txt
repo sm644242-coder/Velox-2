@@ -1,0 +1,4 @@
+discord.py>=2.3.2
+quart>=0.19.4
+aiohttp>=3.9.1
+Pillow>=10.2.0
